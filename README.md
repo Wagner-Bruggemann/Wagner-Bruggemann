@@ -138,7 +138,7 @@
 
 **Localização**: São José, SC, Brasil.
 
-**Idade**: 24 anos e contando!
+**Idade**: 25 anos e contando!
 
 Atualmente, estou me dedicando a estudos para me aprofundar no ecossistema java e suas arquiteturas e aumentando meu conhecimento em padrões de projeto, microserviços e boas práticas de código. Gosto de aprender continuamente e enfrentar desafios que me façam crescer como profissional.
 
