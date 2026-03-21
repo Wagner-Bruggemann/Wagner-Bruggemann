@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Backend`**
 
-## Desenvolvedor apaixonado por tecnologia, com foco em criar soluções web robustas e eficientes. Tenho 24 anos, nasci em Florianópolis, Santa Catarina. Me formei em engenharia de produção em 2022, onde comecei minha jornada no mundo da programação e desde então venho explorando esse vasto cenário.
+## Desenvolvedor apaixonado por tecnologia, com foco em criar soluções web robustas e eficientes. Tenho 25 anos, nasci em Florianópolis, Santa Catarina. Me formei em engenharia de produção em 2022, onde comecei minha jornada no mundo da programação e desde então venho explorando esse vasto cenário.
 
 <p align="left">
     <a href="linkedin.com/in/wagner-bruggemann">
