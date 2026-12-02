@@ -1,161 +1,90 @@
 # 💻 Wagner Brüggemann
 
-**`Desenvolvedor Backend`**
+**`Full Stack Developer | Backend Engineering | Software Architecture`**
 
-## Desenvolvedor apaixonado por tecnologia, com foco em criar soluções web robustas e eficientes. Tenho 25 anos, nasci em Florianópolis, Santa Catarina. Me formei em engenharia de produção em 2022, onde comecei minha jornada no mundo da programação e desde então venho explorando esse vasto cenário.
+Sou desenvolvedor de software com formação em Engenharia de Produção, especializado em desenvolvimento Backend e com experiência Full Stack.
+
+Minha principal especialidade é o ecossistema Java, com foco na construção de aplicações robustas, escaláveis, seguras e de fácil manutenção.
+
+Possuo experiência no desenvolvimento de APIs REST, microserviços, sistemas distribuídos, arquiteturas multitenant, processamento assíncrono e integração entre sistemas.
+
+Tenho interesse em arquitetura de software, inteligência artificial, automação e desenvolvimento de produtos digitais.
+
+---
+
+## 👨‍💻 Sobre mim
+
+- **Formação:** Engenharia de Produção.
+- **Especialidade:** Desenvolvimento Backend e Engenharia de Software.
+- **Stack principal:** Java, Spring Boot, PostgreSQL e Docker.
+- **Arquitetura:** Clean Architecture, Hexagonal Architecture, Event-Driven Architecture e sistemas modulares.
+- **Qualidade de software:** Clean Code, SOLID, Design Patterns e testes automatizados.
+- **Interesses:** Sistemas distribuídos, inteligência artificial, automação e inovação tecnológica.
+- **Localização:** Santa Catarina, Brasil.
+
+Meu objetivo é transformar problemas complexos em soluções simples, eficientes e sustentáveis, priorizando qualidade, segurança, desempenho e evolução contínua do software.
+
+---
+
+## 📚 Linguagens e Tecnologias
 
 <p align="left">
-    <a href="linkedin.com/in/wagner-bruggemann">
-        <img alt="Linkedin" title="Linkedin" src="https://custom-icon-badges.demolab.com/badge/-Linkedin-blue?style=for-the-badge&logoColor=white&logo=link" />
-    </a>
-    <a href="https://namgrengaw.com/">
-        <img alt="Portfolio" title="Portfolio" src="https://custom-icon-badges.demolab.com/badge/-Portifolio-brightgreen?style=for-the-badge&logoColor=white&logo=book" />
-    </a>
-    <a href="https://mail.google.com/mail/?view=cm&to=wagner.bruggemann@gmail.com&su=Olá%20Wagner%2C%20quero%20falar%20sobre%20uma%20oportunidade!&body=Olá%20Wagner%2C%0A%0AEncontrei%20seu%20perfil%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto%20ou%20possível%20colaboração.%0A%0APodemos%20marcar%20um%20horário%20para%20conversar%3F%0A%0AAtenciosamente%2C%0A%5BSeu%20nome%5D" 
-   target="_blank" rel="noopener">
-        <img alt="Email" title="Email" src="https://custom-icon-badges.demolab.com/badge/-Email-orange?style=for-the-badge&logoColor=white&logo=mail" />
-    </a>
-    <a href="https://maps.app.goo.gl/7RMAYGe1WE1oUGEp8">
-        <img alt="Location" title="Location" src="https://custom-icon-badges.demolab.com/badge/Santa Catarina-BR-gold?style=for-the-badge&logo=location&logoColor=white" />
-    </a>
+    <img alt="Java" title="Java" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+    <img alt="Spring" title="Spring" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
+    <img alt="PostgreSQL" title="PostgreSQL" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+    <img alt="Docker" title="Docker" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
+    <img alt="Apache Kafka" title="Apache Kafka" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" />
+    <img alt="MySQL" title="MySQL" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
+    <img alt="JavaScript" title="JavaScript" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+    <img alt="TypeScript" title="TypeScript" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
+    <img alt="Vue.js" title="Vue.js" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" />
+    <img alt="React" title="React" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
+    <img alt="Python" title="Python" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+    <img alt="Flutter" title="Flutter" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" />
+    <img alt="Figma" title="Figma" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />
 </p>
 
 ---
-### 📚 Linguagens e Tecnologias
 
-<p>
-    <img 
-    align="left"
-    alt="java"
-    title="java"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
-    />
-    <img 
-    align="left"
-    alt="javascript"
-    title="javascript"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-    />
-    <img 
-    align="left"
-    alt="typescript"
-    title="typescript"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-    />
-    <img 
-    align="left"
-    alt="python"
-    title="python"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-    />
-    <img 
-    align="left"
-    alt="flutter"
-    title="flutter"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" 
-    />
-    <img 
-    align="left"
-    alt="spring"
-    title="spring"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" 
-    />
-    <img 
-    align="left"
-    alt="vuejs"
-    title="vuejs"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" 
-    />
-    <img 
-    align="left"
-    alt="react"
-    title="react"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-    />
-    <img 
-    align="left"
-    alt="docker"
-    title="docker"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" 
-    />
-    <img 
-    align="left"
-    alt="apachekafka"
-    title="apachekafka"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" 
-    />
-    <img 
-    align="left"
-    alt="postgresql"
-    title="postgresql"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" 
-    />
-    <img 
-    align="left"
-    alt="mysql"
-    title="mysql"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
-    />
-    <img 
-    align="left"
-    alt="figma"
-    title="figma"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" 
-    />
-</p>  
+## 🎯 Áreas de interesse
 
-<br/>
-<br/>
+- Software Architecture & System Design
+- Distributed Systems & Microservices
+- Event-Driven Architecture
+- Domain-Driven Design
+- Artificial Intelligence & LLMs
+- Software Development Automation
+- SaaS & Digital Products
 
-## Sobre mim
-**Profissão**: Desenvolvedor Web na Jtech - Veolia, onde atuo há cerca de 4 anos.
+---
 
-**Localização**: São José, SC, Brasil.
+## 📈 Estatísticas
 
-**Idade**: 25 anos e contando!
+<p align="center">
+    <img
+        alt="GitHub Stats"
+        height="180"
+        src="https://github-readme-stats.vercel.app/api?username=Wagner-Bruggemann&show_icons=true&theme=blue_navy"
+    />
+    <img
+        alt="Top Languages"
+        height="180"
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wagner-Bruggemann&layout=compact&locale=pt-br&theme=blue_navy&langs_count=9&custom_title=Tecnologias"
+    />
+</p>
 
-Atualmente, estou me dedicando a estudos para me aprofundar no ecossistema java e suas arquiteturas e aumentando meu conhecimento em padrões de projeto, microserviços e boas práticas de código. Gosto de aprender continuamente e enfrentar desafios que me façam crescer como profissional.
+---
 
-## 📈 Estátisticas
-<p>
-<img 
-    align="left"
-    alt="GitHub Stats"
-    height="200"
-    style="padding-right: 10px;"
-    src="https://github-readme-stats.vercel.app/api?username=Wagner-Bruggemann&show_icons=true&theme=blue_navy"
-/>
-<img 
-    align="left"
-    alt="GitHub Stats"
-    height="200"
-    style="padding-right: 10px;"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wagner-Bruggemann&layout=compact&locale=pt-br&theme=blue_navy&langs_count=9&custom_title=Tecnologias"
-/>
+## 🌐 Contato
+
+<p align="left">
+    <a href="https://www.linkedin.com/in/wagner-bruggemann/">
+        <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+    <a href="https://namgrengaw.com/">
+        <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    </a>
+    <a href="mailto:wagner.bruggemann@gmail.com">
+        <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    </a>
 </p>
